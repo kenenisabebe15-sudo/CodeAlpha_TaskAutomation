@@ -1,0 +1,4 @@
+Hello team,
+Please contact support@codealpha.tech for internship queries.
+You can also reach out to john.doe99@example.com or hr_department@company.org.
+Invalid emails like user@.com or @domain.com should be ignored.
