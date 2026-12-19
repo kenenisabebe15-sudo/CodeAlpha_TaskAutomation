@@ -15,7 +15,7 @@ An all-in-one Python automation toolkit implementing all three workflow automati
 
 ## How to Run
 ```bash
-git clone https://github.com
+git clone https://github.com/kenenisabebe15-sudo/CodeAlpha_TaskAutomation.git
 cd CodeAlpha_TaskAutomation
 python automation_suite.py
 ```
